@@ -1332,4 +1332,4 @@ kubectl delete secret -n hackathon-n8n n8n-tls
 
 **This deployment guide provides production-ready configurations that have been tested and validated. Execute the scripts in order and customize the variables for your specific environment. All configurations are designed for high availability, security, and scalability across the Caribbean region.**
 
-**Good luck with your third deployment attempt! 🚀**
+**Good luck with your deployment attempt! 🚀**
